@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherScope | Weather Dashboard</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+    <div class="weather-wrapper">
+
+        <div class="container py-5">
+
+            <!-- Navbar -->
+            <nav class="d-flex justify-content-between align-items-center mb-5">
+
+                <h3 class="logo">
+                    <span>☁</span> WeatherScope
+                </h3>
+
+                <span class="live-badge">
+                    <span class="live-dot"></span>
+                    LIVE WEATHER
+                </span>
+
+            </nav>
+
+
+            <!-- Heading -->
+            <div class="text-center heading-section">
+
+                <p class="small-heading">
+                    WEATHER AT YOUR FINGERTIPS
+                </p>
+
+                <h1>
+                    Discover the weather<br>
+                    <span>around you.</span>
+                </h1>
+
+                <p class="subtitle">
+                    Get real-time weather updates for any city in the world.
+                </p>
+
+            </div>
+
+
+            <!-- Search Bar -->
+            <div class="search-box mx-auto mt-5">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="place"
+                    placeholder="Search for a city..."
+                    autocomplete="off"
+                >
+
+                <button onclick="getname()" id="btn">
+                    Search →
+                </button>
+
+            </div>
+
+
+            <!-- Error Message -->
+            <p id="error" class="text-center mt-3"></p>
+
+
+            <!-- Loading Message -->
+            <p id="loading" class="text-center mt-3">
+                </p>
+
+
+            <!-- Weather Result -->
+            <div id="result" class="mt-5"></div>
+
+
+            <!-- Footer -->
+            <footer class="text-center mt-5">
+                Made with ☁ by WeatherScope
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="./script.js"></script>
+
+</body>
+
+</html>

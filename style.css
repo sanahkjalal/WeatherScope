@@ -1,0 +1,295 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: #08152e;
+    color: white;
+}
+
+.weather-wrapper {
+    min-height: 100vh;
+
+    background:
+        radial-gradient(circle at 15% 20%, #234d83 0%, transparent 35%),
+        radial-gradient(circle at 85% 80%, #172d59 0%, transparent 35%),
+        linear-gradient(135deg, #08152e, #102b50, #09172f);
+
+    overflow: hidden;
+}
+
+/* Navbar */
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #65d9ff;
+    font-size: 32px;
+}
+
+.live-badge {
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 9px 16px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #b9d5f4;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #49e6a5;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+/* Heading */
+
+.heading-section {
+    margin-top: 60px;
+}
+
+.small-heading {
+    color: #65d9ff;
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.heading-section h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.heading-section h1 span {
+    color: #65d9ff;
+}
+
+.subtitle {
+    color: #a9bdd6;
+    font-size: 16px;
+}
+
+/* Search */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    max-width: 600px;
+    padding: 9px;
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.17);
+    border-radius: 18px;
+    backdrop-filter: blur(15px);
+}
+
+.search-icon {
+    font-size: 30px;
+    padding: 0 15px;
+    color: #65d9ff;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 15px;
+}
+
+.search-box input::placeholder {
+    color: #a9bdd6;
+}
+
+.search-box button {
+    background: #65d9ff;
+    color: #08152e;
+    border: none;
+    padding: 13px 23px;
+    border-radius: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: white;
+    transform: translateY(-2px);
+}
+
+/* Weather Main Card */
+
+.weather-main {
+    max-width: 750px;
+    margin: auto;
+    padding: 35px;
+
+    background: rgba(255,255,255,0.09);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 25px;
+
+    backdrop-filter: blur(20px);
+
+    box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+
+    animation: appear 0.6s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.city-name {
+    font-size: 27px;
+    font-weight: 600;
+}
+
+.weather-description {
+    color: #a9dff6;
+    text-transform: capitalize;
+    font-size: 17px;
+}
+
+.weather-temperature {
+    font-size: 75px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.weather-icon {
+    width: 115px;
+    height: 115px;
+    object-fit: contain;
+}
+
+/* Weather Details */
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.detail-card {
+    padding: 22px;
+
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 17px;
+
+    transition: 0.3s;
+}
+
+.detail-card:hover {
+    background: rgba(255,255,255,0.15);
+    transform: translateY(-4px);
+}
+
+.detail-card p {
+    color: #a9bdd6;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.detail-card h4 {
+    font-size: 23px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Error */
+
+#error {
+    color: #ff9b9b;
+    font-size: 14px;
+}
+
+/* Loading */
+
+#loading {
+    color: #65d9ff;
+    font-size: 15px;
+}
+
+/* Footer */
+
+footer {
+    color: #829ab8;
+    font-size: 13px;
+    padding-bottom: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .heading-section {
+        margin-top: 35px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .live-badge {
+        font-size: 9px;
+        padding: 7px 10px;
+    }
+
+    .search-box {
+        padding: 7px;
+    }
+
+    .search-icon {
+        padding: 0 8px;
+    }
+
+    .search-box button {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .weather-main {
+        padding: 22px;
+    }
+
+    .weather-temperature {
+        font-size: 55px;
+    }
+
+    .weather-icon {
+        width: 85px;
+        height: 85px;
+    }
+
+    .detail-card {
+        padding: 16px;
+    }
+
+    .detail-card h4 {
+        font-size: 19px;
+    }
+
+}
